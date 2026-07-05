@@ -1,7 +1,9 @@
 source "https://rubygems.org"
 
-# Matches the gems GitHub Pages runs, so local previews behave like production.
-gem "github-pages", group: :jekyll_plugins
+# Jekyll 4 — the site is built by our own GitHub Actions workflow
+# (.github/workflows/deploy.yml), not GitHub's legacy safe-mode builder,
+# so we pin the version directly. No extra plugins are needed.
+gem "jekyll", "~> 4.3"
 
-# Faster incremental rebuilds on macOS while developing locally.
+# Local preview server on Ruby 3+ (`bundle exec jekyll serve`).
 gem "webrick", "~> 1.8"

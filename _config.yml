@@ -19,7 +19,6 @@ kramdown:
 # Files Jekyll should not copy into the built site
 exclude:
   - README.md
-  - cv.html
   - Gemfile
   - Gemfile.lock
   - vendor
