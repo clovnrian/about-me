@@ -1,0 +1,26 @@
+title: Miroslav Babjak
+description: >-
+  Backend engineer, systems thinker, and hands-on CTO with 15+ years of
+  experience building SaaS products.
+author: Miroslav Babjak
+lang: en
+
+# Site location. This repo publishes as a GitHub *project* page, so the site
+# lives under /about-me. If you later add a custom domain (or rename the repo
+# to clovnrian.github.io), set baseurl to "" and update url accordingly.
+url: https://clovnrian.github.io
+baseurl: /about-me
+
+# Build settings
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Files Jekyll should not copy into the built site
+exclude:
+  - README.md
+  - cv.html
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .gitignore

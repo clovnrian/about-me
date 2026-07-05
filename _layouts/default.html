@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}{% if page.subtitle %} — {{ page.subtitle }}{% endif %}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | strip_newlines }}">
+  <meta name="author" content="{{ site.author | default: site.title }}">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:description" content="{{ page.summary | default: site.description | strip_newlines }}">
+  <meta property="og:image" content="{{ '/assets/me.jpg' | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
+
+  <style>
+    :root {
+      --text: #1a2230;
+      --muted: #566072;
+      --line: #e6e8ee;
+      --paper: #ffffff;
+      --bg: #eef0f4;
+      --accent: #2563a8;
+      --accent-soft: #f2f6fc;
+      --shadow: 0 12px 40px rgba(20, 32, 54, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #e7ebf2;
+        --muted: #9aa4b6;
+        --line: #262d3a;
+        --paper: #141922;
+        --bg: #0c0f15;
+        --accent: #6ba7f0;
+        --accent-soft: #172232;
+        --shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: var(--bg); }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 56px 64px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 132px 1fr;
+      gap: 30px;
+      align-items: center;
+      padding-bottom: 30px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 8px;
+    }
+
+    .photo {
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--paper);
+      box-shadow: 0 0 0 1px var(--line), 0 6px 18px rgba(20, 32, 54, 0.12);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 42px;
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+    }
+
+    .hero .subtitle {
+      margin: 0 0 14px;
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 14.5px;
+    }
+
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+
+    .links a:hover { border-bottom-color: var(--accent); }
+
+    /* Content — headings map to README's native levels:
+       h1 = section, h2 = project, h3 = sub-part. The first h1 is the
+       name (also shown in the hero), so it is hidden here. */
+    .content { margin-top: 4px; }
+
+    .content h1, .content h2, .content h3 { line-height: 1.25; }
+
+    .content > h1:first-child { display: none; }
+
+    .content h1 {
+      margin: 8px 0 16px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .content h2 {
+      margin: 30px 0 10px;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .content h3 {
+      margin: 22px 0 4px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    p { margin: 0 0 14px; }
+
+    ul, ol { margin: 10px 0 18px 1.3rem; padding: 0; }
+    li { margin: 5px 0; }
+
+    a { color: var(--accent); }
+
+    blockquote {
+      margin: 20px 0 24px;
+      padding: 16px 22px;
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 8px 8px 0;
+      color: var(--text);
+      font-size: 17px;
+    }
+
+    blockquote p { margin: 0; }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 40px 0;
+    }
+
+    strong { font-weight: 700; }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    /* Responsive */
+    @media (max-width: 720px) {
+      main {
+        margin: 0;
+        padding: 32px 24px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+      .photo { width: 104px; height: 104px; }
+      .hero h1 { font-size: 34px; }
+      .hero .subtitle { font-size: 16.5px; }
+    }
+
+    /* Print — clean single-column resume */
+    @media print {
+      @page { margin: 14mm; }
+      html, body { background: #fff; color: #000; }
+      main {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .photo { box-shadow: none; border: 1px solid #ccc; }
+      .links a { color: #000; }
+      h2, h3, h4, blockquote, li { break-inside: avoid; }
+      a { text-decoration: none; color: #000; }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header class="hero">
+      <img class="photo" src="{{ '/assets/me.jpg' | relative_url }}"
+           alt="Portrait of {{ site.author | default: site.title }}">
+      <div>
+        <h1>{{ page.title | default: site.title }}</h1>
+        {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+        {% if page.links %}
+        <nav class="links">
+          {% for link in page.links %}
+          <a href="{{ link.url }}"{% if link.external %} target="_blank" rel="noopener"{% endif %}>{{ link.name }}</a>
+          {% endfor %}
+        </nav>
+        {% endif %}
+      </div>
+    </header>
+
+    <div class="content">
+      {{ content }}
+    </div>
+
+    <footer>
+      © {{ site.author | default: site.title }} · Built with Jekyll on GitHub Pages
+    </footer>
+  </main>
+</body>
+
+</html>
