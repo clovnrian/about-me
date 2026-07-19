@@ -1,6 +1,6 @@
 # Miroslav Babjak
 
-I'm a hands-on technical leader with 15+ years of experience building SaaS products and leading engineering teams. I'm Head of Development at Itrinity, a SaaS incubator, and CTO and Engineering Manager at UptimeRobot, where I grew from backend developer into technical and people leadership.
+I'm a hands-on technical leader with 15+ years of experience building SaaS products and leading engineering teams. I'm Head of Development at Itrinity, the SaaS incubator that owns UptimeRobot, and serve as UptimeRobot's CTO and Engineering Manager. I grew there from a backend developer into a technical and people leader.
 
 Across my work, I have helped grow acquired products, strengthen their technical foundations, design backend systems and APIs, and lead distributed teams. UptimeRobot serves more than **1.5 million customers** and monitors **8 million URLs and IPs**.
 
@@ -8,13 +8,13 @@ Across my work, I have helped grow acquired products, strengthen their technical
 
 ---
 
-# Current Scope
+# Current Responsibilities
 
 ## Technical Leadership
 
-At UptimeRobot, I lead the product's technical direction while staying hands-on. I work with the product team to turn business requirements into high-level architecture, validate unknowns, identify edge cases, and plan technical-debt reduction projects.
+At UptimeRobot, I lead the product's technical direction while staying hands-on. I work with the product team to translate business requirements into high-level designs, test assumptions, identify edge cases, and plan technical-debt reduction projects.
 
-I design and implement backend applications, systems, and APIs; review architecture; improve infrastructure and application quality; and help the team make pragmatic decisions. My current work is roughly 30% hands-on coding, 30% architecture and design, 20% people management, and 20% planning, product work, and coordination.
+I design and implement backend applications, systems, and APIs. I review architecture, improve infrastructure and application quality, and help the team make pragmatic decisions. My current work is roughly 30% hands-on coding, 30% architecture and design, 20% people management, and 20% planning, product work, and coordination.
 
 I have also led the team's transition toward AI-assisted development, introducing tools and workflows that improve developer productivity while keeping engineering quality and ownership high.
 
@@ -26,14 +26,38 @@ Across Itrinity and UptimeRobot, I manage **14 direct reports** working across S
 
 I value management work that builds strong teams, increases autonomy and ownership, reduces delivery friction, helps engineers grow, and creates better planning and review processes.
 
-### Measured Improvements
+### Management Style
 
-The team's quarterly engineering metrics show how its delivery and review practices evolved from 2023 Q3 through 2026 Q2:
+I manage through context, trust, and clear ownership. My goal is not to become the team's decision bottleneck, but to help engineers develop the judgment to make good decisions and take responsibility for the results.
 
-- Delivery throughput increased from **8.83 to 126.31 merged pull requests per week**, while active contributors grew from 6 to 15.
-- Output per active developer increased from **1.47 to 8.42 pull requests per week**—a 5.7× increase during the same period.
-- Median time to first review fell from **19.62 hours to 2.12 hours**, an 89% reduction.
-- Change failure rate stayed below **2.67%** throughout the period and was **0.18%** in the latest quarter, even as delivery volume increased substantially.
+I expect developers to understand the problem they are solving from both product and customer perspectives. They need clear functional and non-functional requirements, but they also need to question whether those requirements are technically and practically achievable. When the original scope is not viable, they should help find the next best solution and balance implementation effort against customer value.
+
+Once the problem and constraints are clear, the engineer prepares a technical specification that describes the chosen solution, architecture, and integration with other services. I review the specification as part of the development process. My feedback is intended to help the author learn: I explain why I prefer a different approach, and we discuss the alternatives until we are aligned on the solution.
+
+I don't manage by saying, “Do it this way because I said so.” Even when I create the initial specification myself, I expect the engineer implementing it to review it critically, challenge the decisions, and suggest a better solution. This helps engineers learn how to translate business rules into technical designs, stand behind their opinions, and make decisions that balance technical quality with business value.
+
+Remote and distributed teams require especially intentional communication. I keep communication asynchronous wherever possible. Comments, decisions, and other important context should live alongside the relevant project or task in the project management system. They should not be lost in private conversations. Team members should not need a teammate to be online at the same time: work should have clear ownership, written context, and handoff-ready decisions. Synchronous meetings remain useful when they genuinely add value, but they should not be the default coordination mechanism.
+
+When delivery slows down, I look first for unclear priorities, missing context, process friction, or system problems before assuming that individuals are the problem. As engineers grow their judgment and ownership, I build a team I can rely on to make strong decisions without waiting for my approval.
+
+My management goals are to:
+
+- build teams that are strong, calm, and increasingly self-sufficient;
+- grow ownership and decision-making at every level;
+- reduce friction in planning, reviews, and delivery;
+- help engineers develop both technically and professionally;
+- create an environment where feedback is direct, useful, and safe;
+- use AI to increase team capability while preserving quality, understanding, and accountability.
+
+### Management Outcomes
+
+Quarterly engineering metrics show that the team's delivery and review practices improved substantially over the past three years:
+
+- Team delivery throughput increased by more than **14×**, while output per active engineer increased by **5.7×**.
+- Median time to first review decreased by **89%**, shortening the feedback cycle and reducing delivery friction.
+- Change failure rates remained below **2.67%** throughout the period and reached **0.18%** in the latest quarter.
+
+These results show that the team increased delivery capacity and speed while maintaining a strong quality baseline rather than trading reliability for throughput.
 
 ---
 
@@ -45,7 +69,7 @@ Itrinity is a SaaS incubator that acquires early-stage products with strong pote
 
 ### UptimeRobot — CTO / Engineering Manager (2023–present); Lead Backend Developer (2020–2023)
 
-I joined UptimeRobot as a backend developer and took over technical ownership from its founder. I have led infrastructure and application improvements, designed and implemented new applications, systems, and APIs, and grown the engineering team from one developer to **eight engineers**, supported by testing and DevOps.
+I joined UptimeRobot as a backend developer and took over technical ownership from its founder. I have led infrastructure and application improvements, designed and implemented new applications, systems, and APIs, and grown the engineering team from one developer to **eight engineers**, with support from testing and DevOps.
 
 ### EmailListVerify — Developer (2019–2020)
 
@@ -75,11 +99,11 @@ Technology changes. Sound engineering judgment doesn't.
 
 # How I Work
 
-I've worked fully remotely for the last several years and thrive in asynchronous teams.
+I've worked fully remotely for several years and thrive in asynchronous teams.
 
 I work well with a high degree of autonomy. I identify high-impact problems, align with product goals, and drive work from design through production.
 
-I combine technical depth with engineering leadership: designing systems, reviewing architecture, writing production code, investigating bottlenecks, improving developer productivity, and helping teams work with more ownership.
+My work combines technical depth with engineering leadership. I design systems, review architecture, write production code, investigate bottlenecks, improve developer productivity, and help teams work with more ownership.
 
 AI has fundamentally changed how I build software. I use it daily to:
 
@@ -110,80 +134,127 @@ Some of my best engineering decisions came from abandoning my original design af
 
 # Selected Engineering Decisions
 
-## Building a Distributed Monitoring Platform
+## Evolving UptimeRobot's Monitoring Core
 
-### The problem
+### The context
 
-We needed to monitor more than **8 million endpoints** while supporting monitoring from multiple locations and reducing infrastructure costs.
+In the capacity snapshot for this work, UptimeRobot had around **8 million configured monitors**, of which approximately **5.7 million were active**. The infrastructure had to support the full configured population, maintain at least **20% additional headroom**, and support monitoring from multiple locations.
 
-### What turned out to be wrong
+This is a different engineering problem from simply making one checker faster. Scheduling, checking, result processing, capacity planning, and operational visibility all need to work together.
 
-My first assumption was that a Node.js scheduler backed by BullMQ and Redis would scale well enough.
+### The challenge
 
-It didn't.
+The first version of the monitoring core was a single Node.js application responsible for scheduling monitors, sending checks, and processing results. It scaled poorly because each process handled a static range of monitors, making it difficult to distribute load effectively. It also could not support monitoring from multiple locations.
 
-BullMQ performance degraded dramatically once the queue exceeded roughly one million scheduled jobs because of Lua-script bottlenecks.
+The first version of Monitoring Core 2.0 introduced separate scheduler, checker, and processor components connected through queues. That improved the separation of responsibilities, but we found that a queue-first design was a dead end for the scale and operational model we needed. We therefore refactored it toward clearer operational behavior while retaining support for multiple monitoring locations.
 
-Our original queue-based architecture also made the system difficult to operate because we could not see why checks were delayed.
+### How I approached it
 
-### What I explored
+I treated the monitoring core as a system rather than optimizing one component in isolation. I led the evaluation of several queueing, messaging, and implementation approaches, using prototypes and production feedback to test their operational characteristics as well as their performance.
 
-- Node.js + BullMQ
-- Go
-- Rust prototypes
-- RabbitMQ
-- Kafka
-- NATS JetStream
+When the queue-based direction proved unsuitable, we used what we learned to refactor toward the current architecture instead of continuing to optimize the wrong abstraction.
 
-Each option solved some problems while introducing others.
+That work showed that the best theoretical throughput is not automatically the best production choice. Visibility into scheduling and processing, predictable failure behavior, and a clear capacity model were just as important.
 
-### The decision
+### My role
 
-I chose Go because it provided the best balance of performance, operational simplicity, and fit for the team.
+I designed the architecture, built the prototypes, and implemented the early phases myself. Once the direction was validated, teammates took over more of the implementation while I continued to guide the architecture and review how it evolved.
 
-I redesigned the architecture around request/reply instead of a fully queue-driven model. Throughput decreased slightly, but observability and operational control improved dramatically.
+### The architectural direction
 
-### Lesson learned
+The current architecture evolved from that refactor. It preserves clear boundaries between the scheduler, checker, and processor while changing how they coordinate. The performance-sensitive checking work moved toward Go, where a focused runtime and a simpler deployment model were a better fit for the workload and the team.
 
-At scale, observability is often more valuable than theoretical throughput.
+I kept the checker focused on performing checks, while scheduling and product-specific state remained outside it. This created room to support multiple monitoring locations and new check types without turning the checker into another large, tightly coupled application.
 
----
+### Outcome
 
-## Designing Response Time Storage
-
-### The problem
-
-We needed to store two years of response-time history while keeping dashboards responsive and infrastructure costs predictable.
-
-### Observation
-
-Most customers query recent data. They access historical data much less frequently, but it still needs to be fast.
-
-That meant the storage architecture should reflect how customers use the product rather than treating every data point equally.
-
-### The decision
-
-Instead of introducing another storage pipeline, I reused the existing request logging event stream.
-
-Response times were already part of every event.
-
-ClickHouse became the single storage engine for both logs and response times.
-
-As data ages, aggregation tables, materialized views, and periodic ClickHouse queries progressively aggregate it.
-
-Aggregate states guarantee mathematically correct aggregation without duplicates.
+The resulting architecture improved the team's ability to reason about the monitoring pipeline and make capacity decisions based on the full configured population rather than only the current active load. It allowed scheduling, checking, and result processing to scale and evolve independently, while establishing a simpler path for running performance-sensitive checks.
 
 ### Lesson learned
 
-Understanding customer access patterns was more valuable than optimizing storage in isolation.
+At scale, observability and operational control can be more valuable than maximum theoretical throughput. A system that the team can understand, measure, and safely evolve is often the stronger engineering decision.
 
 ---
 
-## Building Shared Backend APIs
+## Designing Response-Time Storage for Long-Term History
 
-Instead of creating independent implementations for every API, I built a shared domain layer following Domain-Driven Design and CQRS.
+### The context
 
-This reduced duplicated business logic while allowing internal APIs, public APIs, and future interfaces to evolve independently.
+Response-time history is an important part of the monitoring experience. Customers need detailed, responsive views of recent checks, while older data is queried less often but still needs to remain useful.
+
+We wanted to retain up to two years of history without making the system unnecessarily expensive or difficult to operate.
+
+### The challenge
+
+The earlier design used different storage paths for recent and historical data. That made the read path and data lifecycle more complex while treating all response-time data as if it had the same access pattern.
+
+The real problem was therefore not just choosing a faster database. We needed a storage model that reflected how the data was queried as it aged.
+
+### How I approached it
+
+I started with customer access patterns rather than database technology. Recent data needed detail and low-latency access; older data could be progressively summarized as long as the historical view remained useful.
+
+Instead of creating another independent data pipeline, I reused the existing request-event stream. Response-time information was already part of those events, so the same source could support both request history and response-time analysis.
+
+### My role
+
+I designed and implemented the storage architecture end to end, working through the trade-offs between detail, query performance, retention, and operational complexity.
+
+### The architectural direction
+
+ClickHouse became the shared analytical store for request logs and response-time data. Recent information remains more detailed, while older information is progressively represented through coarser-grained aggregates.
+
+The query layer selects the appropriate representation based on the age of the data. This keeps recent dashboards responsive without requiring the system to retain every historical data point at the same level of detail.
+
+### Outcome
+
+The resulting design replaced a more complicated split between recent and historical response-time data with a clearer storage and query model. It made long-term retention more predictable, kept recent views responsive, and reduced the number of independent data paths the team had to maintain.
+
+### Lesson learned
+
+Storage architecture should follow customer access patterns and data lifecycle. Treating every data point identically would have been simpler at first, but less effective over the life of the product.
+
+---
+
+## Building Shared Backend Capabilities for Multiple Interfaces
+
+### The context
+
+We were migrating the product dashboard from a legacy PHP monolith to a modern React application. The new frontend needed an internal API that could expose the product's capabilities without carrying the assumptions of the old dashboard into the new system.
+
+That API later became the foundation for a new public API, an MCP interface, and internal scheduled jobs.
+
+### The challenge
+
+These interfaces needed different contracts, authentication models, and ways of presenting data, but they still operated on the same business concepts. Implementing the logic independently for each interface would have created duplicated validation and behavior, increased the chance of inconsistencies, and made every future feature more expensive to deliver.
+
+The goal was to separate the way a capability was accessed from the capability itself.
+
+### How I approached it
+
+I designed the internal API around shared application and domain capabilities rather than putting product logic directly into HTTP controllers. Domain-Driven Design and CQRS made this practical. DDD kept the code organized around business domains and made the intent easier to understand. CQRS separated commands from queries and made the real business operations explicit and easier to compose across interfaces.
+
+The React application became the first consumer, while the underlying operations remained reusable by other interfaces.
+
+When we started building the new public API, I designed it to reuse the same business logic while keeping its own external contracts, authentication, validation, and read models. We applied the same principle when adding MCP and internal cron jobs: each interface could have its own adapter, but the core operation was implemented once.
+
+### My role
+
+I designed and implemented the first version of the internal API for the React application. I then designed the integration approach for the public API and helped establish the shared application layer used by MCP and scheduled jobs.
+
+### The architectural direction
+
+The resulting design separates interface concerns from business capabilities. Controllers, MCP tools, and scheduled jobs handle their own input, permissions, and output formats, while shared application flows handle the underlying operations and side effects.
+
+This allowed us to keep internal and public APIs intentionally different where they needed to be, without maintaining separate implementations of the same product behavior.
+
+### Outcome
+
+New product capabilities could be implemented once and exposed through several interfaces. The React application, public API, MCP, and internal automation could evolve independently at their boundaries while sharing the business logic underneath.
+
+### Lesson learned
+
+The most valuable abstraction was not a common API contract. It was a shared business capability with clear boundaries around it. That gave each interface freedom to evolve without multiplying the cost of every future feature.
 
 ---
 
@@ -193,14 +264,14 @@ I treat technologies as tools rather than goals.
 
 I believe choosing the right tool and language for a problem is one of the most important engineering decisions. The right choice depends on the constraints: team familiarity, operational complexity, performance, ecosystem, and the product's future needs. AI has made it much easier to prototype and compare different approaches before committing, but it has not removed the need for engineering judgment.
 
-Current production work:
+Current production stack:
 
 - Languages and frameworks: Go, TypeScript / Node.js, NestJS
 - Infrastructure and networking: AWS, Hetzner, Cloudflare, NATS
 - Data systems: MySQL, ClickHouse, ScyllaDB
 - Engineering tools: Claude Code, Devin, Codex, Linear, GitHub
 
-Regularly used:
+Other tools I use regularly:
 
 - PostgreSQL
 - RabbitMQ
