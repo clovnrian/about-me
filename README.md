@@ -26,6 +26,15 @@ Across Itrinity and UptimeRobot, I manage **14 direct reports** working across S
 
 I value management work that builds strong teams, increases autonomy and ownership, reduces delivery friction, helps engineers grow, and creates better planning and review processes.
 
+### Measured Improvements
+
+The team's quarterly engineering metrics show how its delivery and review practices evolved from 2023 Q3 through 2026 Q2:
+
+- Delivery throughput increased from **8.83 to 126.31 merged pull requests per week**, while active contributors grew from 6 to 15.
+- Output per active developer increased from **1.47 to 8.42 pull requests per week**—a 5.7× increase during the same period.
+- Median time to first review fell from **19.62 hours to 2.12 hours**, an 89% reduction.
+- Change failure rate stayed below **2.67%** throughout the period and was **0.18%** in the latest quarter, even as delivery volume increased substantially.
+
 ---
 
 # Career Context
