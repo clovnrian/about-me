@@ -1,8 +1,50 @@
 # Miroslav Babjak
 
-Backend engineer, systems thinker, and hands-on CTO with 15+ years of experience building SaaS products—from early MVPs to platforms serving more than **1.5 million customers**.
+I'm a hands-on technical leader with 15+ years of experience building SaaS products and leading engineering teams. I'm Head of Development at Itrinity, a SaaS incubator, and CTO and Engineering Manager at UptimeRobot, where I grew from backend developer into technical and people leadership.
 
-> I enjoy solving difficult engineering problems by questioning assumptions, validating ideas through prototypes and measurements, and designing systems that stay simple to operate as they scale.
+Across my work, I have helped grow acquired products, strengthen their technical foundations, design backend systems and APIs, and lead distributed teams. UptimeRobot serves more than **1.5 million customers** and monitors **8 million URLs and IPs**.
+
+> I enjoy solving difficult engineering problems by questioning assumptions, validating ideas through prototypes and measurements, and designing systems that remain simple to operate at scale.
+
+---
+
+# Current Scope
+
+## Technical Leadership
+
+At UptimeRobot, I lead the product's technical direction while staying hands-on. I work with the product team to turn business requirements into high-level architecture, validate unknowns, identify edge cases, and plan technical-debt reduction projects.
+
+I design and implement backend applications, systems, and APIs; review architecture; improve infrastructure and application quality; and help the team make pragmatic decisions. My current work is roughly 30% hands-on coding, 30% architecture and design, 20% people management, and 20% planning, product work, and coordination.
+
+I have also led the team's transition toward AI-assisted development, introducing tools and workflows that improve developer productivity while keeping engineering quality and ownership high.
+
+## Engineering Management
+
+In 2025, I became Head of Development at Itrinity. I coordinate the five CTOs and engineering managers across the company's portfolio and help align technical direction, engineering practices, and team development.
+
+Across Itrinity and UptimeRobot, I manage **14 direct reports** working across Slovakia, Czechia, Turkey, Cyprus, Serbia, and Spain. My responsibilities include hiring, onboarding, one-to-ones, performance and career development, team structure, planning, delivery processes, engineering standards, and incident management.
+
+I value management work that builds strong teams, increases autonomy and ownership, reduces delivery friction, helps engineers grow, and creates better planning and review processes.
+
+---
+
+# Career Context
+
+## Itrinity — Head of Development (2025–present); Engineer (2019–2025)
+
+Itrinity is a SaaS incubator that acquires early-stage products with strong potential and helps scale them. I work across the company's product portfolio, combining technical leadership with engineering management.
+
+### UptimeRobot — CTO / Engineering Manager (2023–present); Lead Backend Developer (2020–2023)
+
+I joined UptimeRobot as a backend developer and took over technical ownership from its founder. I have led infrastructure and application improvements, designed and implemented new applications, systems, and APIs, and grown the engineering team from one developer to **eight engineers**, supported by testing and DevOps.
+
+### EmailListVerify — Developer (2019–2020)
+
+After its acquisition, I helped grow the product by improving its technical foundation, verification quality, scalability, and feature delivery.
+
+## Sygic — PHP Developer (2015–2019)
+
+I developed and maintained the e-shop, licensing and authentication services, as well as internal websites and other services for a GPS navigation company.
 
 ---
 
@@ -18,17 +60,17 @@ My engineering philosophy is simple:
 - Optimize for long-term operability as much as runtime performance.
 - Ship incrementally and iterate using customer feedback.
 
-Technology changes. Sound engineering judgement doesn't.
+Technology changes. Sound engineering judgment doesn't.
 
 ---
 
 # How I Work
 
-I've been working fully remotely for the last several years and thrive in asynchronous teams.
+I've worked fully remotely for the last several years and thrive in asynchronous teams.
 
-I don't require close supervision or detailed task lists. I naturally identify the highest-impact problem, align with product goals, and drive it from design through production.
+I work well with a high degree of autonomy. I identify high-impact problems, align with product goals, and drive work from design through production.
 
-Although my current title is CTO, I spend most of my time as an engineer—designing systems, reviewing architecture, writing production code, investigating bottlenecks, and improving developer productivity.
+I combine technical depth with engineering leadership: designing systems, reviewing architecture, writing production code, investigating bottlenecks, improving developer productivity, and helping teams work with more ownership.
 
 AI has fundamentally changed how I build software. I use it daily to:
 
@@ -38,13 +80,13 @@ AI has fundamentally changed how I build software. I use it daily to:
 - automate repetitive engineering work
 - accelerate learning and exploration
 
-I see AI as a force multiplier for engineering judgement, not a replacement for it.
+I see AI as a force multiplier for engineering judgment, not a replacement for it.
 
 ---
 
 # Engineering Approach
 
-A recurring pattern across my projects is:
+I use a recurring pattern across my projects:
 
 1. Understand the real problem.
 2. Challenge the obvious solution.
@@ -53,7 +95,7 @@ A recurring pattern across my projects is:
 5. Choose the simplest solution that satisfies today's constraints.
 6. Leave a clear path for future evolution.
 
-Many of my best engineering decisions came from abandoning my original design after evidence showed it wasn't the right one.
+Some of my best engineering decisions came from abandoning my original design after evidence showed it wasn't the right one.
 
 ---
 
@@ -63,7 +105,7 @@ Many of my best engineering decisions came from abandoning my original design af
 
 ### The problem
 
-We needed to monitor more than **8 million endpoints** while supporting future multi-location monitoring and reducing infrastructure costs.
+We needed to monitor more than **8 million endpoints** while supporting monitoring from multiple locations and reducing infrastructure costs.
 
 ### What turned out to be wrong
 
@@ -71,9 +113,9 @@ My first assumption was that a Node.js scheduler backed by BullMQ and Redis woul
 
 It didn't.
 
-BullMQ performance degraded dramatically once the queue exceeded roughly one million scheduled jobs due to Lua-script bottlenecks.
+BullMQ performance degraded dramatically once the queue exceeded roughly one million scheduled jobs because of Lua-script bottlenecks.
 
-Our original queue-based architecture also made the system difficult to operate because we lost visibility into where checks were delayed.
+Our original queue-based architecture also made the system difficult to operate because we could not see why checks were delayed.
 
 ### What I explored
 
@@ -88,9 +130,9 @@ Each option solved some problems while introducing others.
 
 ### The decision
 
-I chose Go because it provided the best balance between performance, operational simplicity and team adoption.
+I chose Go because it provided the best balance of performance, operational simplicity, and fit for the team.
 
-I redesigned the architecture around request/reply instead of a fully queue-driven model. Throughput became slightly lower, but observability and operational control improved dramatically.
+I redesigned the architecture around request/reply instead of a fully queue-driven model. Throughput decreased slightly, but observability and operational control improved dramatically.
 
 ### Lesson learned
 
@@ -102,13 +144,13 @@ At scale, observability is often more valuable than theoretical throughput.
 
 ### The problem
 
-Store two years of response time history while keeping dashboards responsive and infrastructure costs predictable.
+We needed to store two years of response-time history while keeping dashboards responsive and infrastructure costs predictable.
 
 ### Observation
 
-Most customers query recent data. Historical data is accessed much less frequently but still needs to be fast.
+Most customers query recent data. They access historical data much less frequently, but it still needs to be fast.
 
-That meant storage architecture should reflect product behaviour rather than treating every data point equally.
+That meant the storage architecture should reflect how customers use the product rather than treating every data point equally.
 
 ### The decision
 
@@ -118,7 +160,7 @@ Response times were already part of every event.
 
 ClickHouse became the single storage engine for both logs and response times.
 
-Data is progressively aggregated as it ages using aggregation tables, materialized views and periodic ClickHouse queries.
+As data ages, aggregation tables, materialized views, and periodic ClickHouse queries progressively aggregate it.
 
 Aggregate states guarantee mathematically correct aggregation without duplicates.
 
@@ -132,7 +174,7 @@ Understanding customer access patterns was more valuable than optimizing storage
 
 Instead of creating independent implementations for every API, I built a shared domain layer following Domain-Driven Design and CQRS.
 
-This reduced duplicated business logic while allowing internal APIs, public APIs and future interfaces to evolve independently.
+This reduced duplicated business logic while allowing internal APIs, public APIs, and future interfaces to evolve independently.
 
 ---
 
@@ -140,30 +182,52 @@ This reduced duplicated business logic while allowing internal APIs, public APIs
 
 I treat technologies as tools rather than goals.
 
-Languages:
-- Go
-- TypeScript / Node.js
-- Python
-- PHP
+I believe choosing the right tool and language for a problem is one of the most important engineering decisions. The right choice depends on the constraints: team familiarity, operational complexity, performance, ecosystem, and the product's future needs. AI has made it much easier to prototype and compare different approaches before committing, but it has not removed the need for engineering judgment.
 
-Infrastructure:
-- AWS
-- Docker
-- ClickHouse
+Current production work:
+
+- Languages and frameworks: Go, TypeScript / Node.js, NestJS
+- Infrastructure and networking: AWS, Hetzner, Cloudflare, NATS
+- Data systems: MySQL, ClickHouse, ScyllaDB
+- Engineering tools: Claude Code, Devin, Codex, Linear, GitHub
+
+Regularly used:
+
 - PostgreSQL
-- MySQL
-- Redis
-- Dragonfly
-- NATS
-- Kafka
+- RabbitMQ
 - Terraform
+- GitHub Actions
+
+Historical:
+
+- PHP
+- React
+- WordPress
+- Jira
+- Confluence
+
+Prototype and exploration:
+
+- Kafka
+- Elixir
+- Python
+- Rust
 
 Areas of interest:
+
 - Distributed systems
 - Event-driven architecture
 - Observability
 - Performance engineering
-- AI-native software development
+- AI-assisted software development
+- Engineering management
+
+---
+
+# Education
+
+- Slovak University of Technology in Bratislava — 2012–2015
+- Brno University of Technology — 2009–2012
 
 ---
 
@@ -171,6 +235,6 @@ Areas of interest:
 
 Most of my career has been spent building commercial SaaS products.
 
-I'm now entering a stage where I'd like to share more of my experience through technical writing, open-source projects and conversations with other engineers.
+I'm at a point in my career where I want to share more of my experience through technical writing, open-source projects, and conversations with other engineers.
 
-I enjoy learning from people with strong engineering opinions and working on products where engineering decisions have a direct impact on customers.
+I enjoy learning from people with strong engineering opinions and working on products where engineering decisions directly affect customers.

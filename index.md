@@ -4,13 +4,17 @@
 # Edit README.md; you should never need to touch this file.
 layout: default
 title: Miroslav Babjak
-subtitle: Backend engineer, systems thinker, and hands-on CTO with 15+ years building SaaS products.
+subtitle: Hands-on technical leader, Head of Development at Itrinity, and CTO and Engineering Manager at UptimeRobot.
 summary: >-
-  Backend engineer and hands-on CTO with 15+ years of experience building SaaS
-  products — from early MVPs to platforms serving 1.5 million customers.
+  Hands-on technical leader with 15+ years building SaaS products and leading
+  engineering teams. Head of Development at Itrinity and CTO and Engineering
+  Manager at UptimeRobot.
 links:
   - name: GitHub
     url: https://github.com/clovnrian
+    external: true
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/miroslav-babjak-90047790
     external: true
 ---
 
